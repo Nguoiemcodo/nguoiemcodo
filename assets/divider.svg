@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 36" width="840" height="36" role="img" aria-label="Sparkle divider">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#C4B5FD" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#F9A8D4" stop-opacity="1" />
+      <stop offset="75%" stop-color="#93C5FD" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#DBEAFE" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 2.8s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(0.92); opacity: 0.8; }
+        50% { transform: scale(1.14); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <path d="M20,18 L378,18" stroke="url(#lineGrad)" stroke-width="2" stroke-linecap="round" />
+  <path d="M462,18 L820,18" stroke="url(#lineGrad)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Center tiny yellow bow / magic star emblem -->
+  <g class="pulse" transform="translate(420,18)">
+    <!-- Subtle halo circle -->
+    <circle cx="0" cy="0" r="12" fill="#FFF7FB" stroke="#FDE047" stroke-width="1.5" stroke-dasharray="3 2.5" />
+    <!-- 4-point golden star -->
+    <path d="M0,-9 L2.4,-2.4 L9,0 L2.4,2.4 L0,9 L-2.4,2.4 L-9,0 L-2.4,-2.4 Z" fill="#FACC15" />
+    <circle cx="0" cy="0" r="2.1" fill="#FFFBEB" />
+  </g>
+
+  <!-- Flanking dots -->
+  <circle cx="394" cy="18" r="2.6" fill="#C4B5FD" />
+  <circle cx="446" cy="18" r="2.6" fill="#F9A8D4" />
+  <circle cx="366" cy="18" r="1.8" fill="#FDE047" />
+  <circle cx="474" cy="18" r="1.8" fill="#FDE047" />
+</svg>

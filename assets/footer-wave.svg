@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 110" width="840" height="110" role="img" aria-label="Pastel starry wave footer">
+  <defs>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDD6FE" />
+      <stop offset="50%" stop-color="#FBCFE8" />
+      <stop offset="100%" stop-color="#BFDBFE" />
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="50%" stop-color="#F9A8D4" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+    <style>
+      .star {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: twinkle 3.6s ease-in-out infinite;
+      }
+      .s2 { animation-delay: 0.9s; }
+      .s3 { animation-delay: 1.8s; }
+      .s4 { animation-delay: 2.5s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.5; transform: scale(0.85); }
+        50% { opacity: 1; transform: scale(1.2); }
+      }
+    </style>
+  </defs>
+
+  <!-- Soft back wave -->
+  <path d="M0,46 C140,12 280,76 420,44 C560,12 700,72 840,36 L840,110 L0,110 Z" fill="url(#waveBack)" opacity="0.7" />
+  <!-- Soft front wave -->
+  <path d="M0,62 C170,92 310,34 460,64 C610,94 730,42 840,60 L840,110 L0,110 Z" fill="url(#waveFront)" opacity="0.9" />
+
+  <!-- Floating golden sparkles -->
+  <path class="star" d="M120,24 L122,30 L128,32 L122,34 L120,40 L118,34 L112,32 L118,30 Z" fill="#FACC15" />
+  <path class="star s2" d="M290,14 L291.6,18.5 L296,20 L291.6,21.5 L290,26 L288.4,21.5 L284,20 L288.4,18.5 Z" fill="#C4B5FD" />
+  <path class="star s3" d="M560,18 L562,23.5 L567.5,25.5 L562,27.5 L560,33 L558,27.5 L552.5,25.5 L558,23.5 Z" fill="#FACC15" />
+  <path class="star s4" d="M720,20 L721.6,24.5 L726,26 L721.6,27.5 L720,32 L718.4,27.5 L714,26 L718.4,24.5 Z" fill="#F472B6" />
+
+  <!-- Soft footer caption -->
+  <text x="420" y="90" text-anchor="middle" font-family="'Segoe UI', 'Quicksand', 'Nunito', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#4C1D95" letter-spacing="0.6">
+    Banishment, This World! · Thanks for stopping by ♡
+  </text>
+</svg>
